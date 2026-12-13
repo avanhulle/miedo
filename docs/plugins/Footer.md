@@ -31,7 +31,6 @@ To change the footer further (styles, different markup), see [[customizing compo
   options:
     links:
       GitHub: https://github.com/jackyzha0/quartz
-      Discord Community: https://discord.gg/cRFFHYye7t
   layout:
     position: footer
     priority: 50
